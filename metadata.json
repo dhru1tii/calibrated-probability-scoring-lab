@@ -1,0 +1,6 @@
+{
+  "name": "Calibrated Probability Scoring Lab",
+  "description": "Interactive probability calibration explorer and complete academic Python submission package comparing Logistic Regression, Tree Ensembles, Platt Scaling, and Isotonic Regression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
